@@ -1,0 +1,111 @@
+[
+  {
+    "id": "parramatta-south",
+    "name": "Parramatta South",
+    "nearby_schools": ["wsu"],
+    "distance_to_cbd_km": 24,
+    "transport_to_cbd_min": 35,
+    "safety_rating": 3,
+    "costs": {
+      "rent_shared_room": { "min": 200, "max": 300, "avg": 250 },
+      "rent_studio": { "min": 350, "max": 500, "avg": 420 },
+      "groceries": { "min": 80, "max": 130, "avg": 100 },
+      "eating_out": { "min": 50, "max": 100, "avg": 70 },
+      "transport_opal": { "min": 30, "max": 60, "avg": 45 },
+      "utilities_per_person": { "min": 20, "max": 50, "avg": 35 },
+      "internet_per_person": { "min": 15, "max": 30, "avg": 22 },
+      "phone_plan": { "min": 10, "max": 30, "avg": 20 },
+      "entertainment_misc": { "min": 30, "max": 80, "avg": 50 }
+    },
+    "total_weekly_estimate": { "min": 435, "max": 780, "avg": 592 },
+    "total_annual_estimate": { "min": 22620, "max": 40560, "avg": 30784 },
+    "student_accommodation_options": [
+      "WSU Parramatta Campus residences",
+      "Share houses in Parramatta",
+      "Westmead and Harris Park nearby"
+    ],
+    "notes": "Western Sydney University's main Masters campus. Well-connected by train (Parramatta station). Very affordable compared to inner Sydney. Large Vietnamese community in Cabramatta (~25 min by train)."
+  },
+  {
+    "id": "north-ryde",
+    "name": "North Ryde",
+    "nearby_schools": ["macquarie"],
+    "distance_to_cbd_km": 16,
+    "transport_to_cbd_min": 30,
+    "safety_rating": 4,
+    "costs": {
+      "rent_shared_room": { "min": 250, "max": 380, "avg": 310 },
+      "rent_studio": { "min": 450, "max": 650, "avg": 540 },
+      "groceries": { "min": 90, "max": 140, "avg": 110 },
+      "eating_out": { "min": 60, "max": 120, "avg": 85 },
+      "transport_opal": { "min": 35, "max": 60, "avg": 47 },
+      "utilities_per_person": { "min": 25, "max": 55, "avg": 38 },
+      "internet_per_person": { "min": 15, "max": 30, "avg": 22 },
+      "phone_plan": { "min": 10, "max": 30, "avg": 20 },
+      "entertainment_misc": { "min": 40, "max": 100, "avg": 65 }
+    },
+    "total_weekly_estimate": { "min": 525, "max": 965, "avg": 737 },
+    "total_annual_estimate": { "min": 27300, "max": 50180, "avg": 38324 },
+    "student_accommodation_options": [
+      "Macquarie University Campus Village (UniLodge)",
+      "Share houses in Ryde, Meadowbank, Epping",
+      "Purpose-built student accommodation in Macquarie Park"
+    ],
+    "notes": "Direct metro access to city (Macquarie University station on Sydney Metro NW line). Technology hub area with many tech companies nearby. Macquarie Park has many Optus, Microsoft, Roche offices nearby — good for internships."
+  },
+  {
+    "id": "wollongong",
+    "name": "Wollongong",
+    "nearby_schools": ["uow"],
+    "distance_to_cbd_km": 80,
+    "transport_to_cbd_min": 90,
+    "safety_rating": 4,
+    "costs": {
+      "rent_shared_room": { "min": 160, "max": 250, "avg": 200 },
+      "rent_studio": { "min": 280, "max": 420, "avg": 340 },
+      "groceries": { "min": 70, "max": 120, "avg": 90 },
+      "eating_out": { "min": 40, "max": 90, "avg": 60 },
+      "transport_opal": { "min": 10, "max": 30, "avg": 18 },
+      "utilities_per_person": { "min": 20, "max": 45, "avg": 30 },
+      "internet_per_person": { "min": 15, "max": 30, "avg": 22 },
+      "phone_plan": { "min": 10, "max": 30, "avg": 20 },
+      "entertainment_misc": { "min": 20, "max": 60, "avg": 38 }
+    },
+    "total_weekly_estimate": { "min": 345, "max": 655, "avg": 478 },
+    "total_annual_estimate": { "min": 17940, "max": 34060, "avg": 24856 },
+    "student_accommodation_options": [
+      "UOW Campus Accommodation (UniLodge)",
+      "Share houses in Gwynneville, Keiraville, North Wollongong",
+      "Homestay programs arranged by UOW International"
+    ],
+    "notes": "Wollongong là vùng ngoại ô phân loại 'regional' của Úc — sinh viên tốt nghiệp tại đây đủ điều kiện xin Visa Subclass 476/485 lên đến 3 năm ở lại làm việc (thay vì 2 năm cho metropolitan Sydney). Chi phí sinh hoạt thấp nhất trong 4 trường. Bãi biển đẹp, thành phố yên bình, phù hợp học tập."
+  },
+  {
+    "id": "ultimo-city",
+    "name": "Ultimo / Sydney CBD",
+    "nearby_schools": ["uts"],
+    "distance_to_cbd_km": 1,
+    "transport_to_cbd_min": 5,
+    "safety_rating": 4,
+    "costs": {
+      "rent_shared_room": { "min": 350, "max": 500, "avg": 420 },
+      "rent_studio": { "min": 600, "max": 900, "avg": 720 },
+      "groceries": { "min": 100, "max": 160, "avg": 130 },
+      "eating_out": { "min": 70, "max": 150, "avg": 100 },
+      "transport_opal": { "min": 10, "max": 30, "avg": 18 },
+      "utilities_per_person": { "min": 30, "max": 70, "avg": 48 },
+      "internet_per_person": { "min": 15, "max": 30, "avg": 22 },
+      "phone_plan": { "min": 10, "max": 30, "avg": 20 },
+      "entertainment_misc": { "min": 60, "max": 150, "avg": 100 }
+    },
+    "total_weekly_estimate": { "min": 645, "max": 1120, "avg": 858 },
+    "total_annual_estimate": { "min": 33540, "max": 58240, "avg": 44616 },
+    "student_accommodation_options": [
+      "UniLodge UTS Tower",
+      "Iglu Student Accommodation (Broadway, Redfern)",
+      "Share houses in Glebe, Newtown, Chippendale, Pyrmont",
+      "Scape student accommodation"
+    ],
+    "notes": "Ngay cạnh CBD Sydney. Chi phí sinh hoạt cao nhất nhưng tiện lợi nhất — không cần tàu xe tốn kém. Tech Central xây dựng ngay cạnh UTS, khu vực đang bùng nổ việc làm IT. Rất nhiều quán ăn Việt tại Cabramatta (40 phút tàu) và Marrickville (15 phút xe đạp)."
+  }
+]

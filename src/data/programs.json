@@ -1,0 +1,169 @@
+[
+  {
+    "id": "wsu-master-ai",
+    "school_id": "wsu",
+    "level": "Postgraduate",
+    "degree_type": "Master",
+    "field": "Artificial Intelligence",
+    "specializations": [
+      "Machine Learning",
+      "Deep Learning",
+      "Data Engineering",
+      "Big Data"
+    ],
+    "duration_years": 2,
+    "tuition": {
+      "annual_aud": 41219,
+      "total_aud": 82438,
+      "currency": "AUD",
+      "per_credit_point_aud": null,
+      "includes_student_services_fee": false
+    },
+    "tuition_trend": [
+      { "year": 2022, "annual_aud": 37500 },
+      { "year": 2023, "annual_aud": 39000 },
+      { "year": 2024, "annual_aud": 40000 },
+      { "year": 2025, "annual_aud": 41219 },
+      { "year": 2026, "annual_aud": 41219 }
+    ],
+    "credit_points_total": null,
+    "delivery_mode": "On-campus",
+    "has_online_option": false,
+    "intakes": ["February", "July"],
+    "cricos_code": "101783",
+    "program_url": "https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-artificial-intelligence",
+    "career_outcomes": [
+      "Solutions Architect",
+      "Data Engineer",
+      "Data Scientist",
+      "Machine Learning Specialist",
+      "Big Data Machine Learning Specialist"
+    ]
+  },
+  {
+    "id": "macquarie-master-it-ai",
+    "school_id": "macquarie",
+    "level": "Postgraduate",
+    "degree_type": "Master",
+    "field": "Information Technology — Artificial Intelligence",
+    "specializations": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Data Science",
+      "Cybersecurity"
+    ],
+    "duration_years": 2,
+    "tuition": {
+      "annual_aud": 46300,
+      "total_aud": 92600,
+      "currency": "AUD",
+      "per_credit_point_aud": null,
+      "includes_student_services_fee": false
+    },
+    "tuition_trend": [
+      { "year": 2022, "annual_aud": 40500 },
+      { "year": 2023, "annual_aud": 42000 },
+      { "year": 2024, "annual_aud": 44500 },
+      { "year": 2025, "annual_aud": 46300 },
+      { "year": 2026, "annual_aud": 46300 }
+    ],
+    "credit_points_total": null,
+    "delivery_mode": "On-campus",
+    "has_online_option": false,
+    "intakes": ["February", "July"],
+    "cricos_code": null,
+    "program_url": "https://www.mq.edu.au/study/find-a-course/courses/master-of-information-technology-in-artificial-intelligence/",
+    "career_outcomes": [
+      "AI Engineer",
+      "Data Scientist",
+      "Machine Learning Engineer",
+      "IT Consultant",
+      "Software Engineer"
+    ]
+  },
+  {
+    "id": "uow-master-it",
+    "school_id": "uow",
+    "level": "Postgraduate",
+    "degree_type": "Master",
+    "field": "Information Technology",
+    "specializations": [
+      "Enterprise Systems",
+      "Information Design and Analysis",
+      "Information Systems Development"
+    ],
+    "duration_years": 2,
+    "tuition": {
+      "annual_aud": 42768,
+      "total_aud": 85536,
+      "currency": "AUD",
+      "per_credit_point_aud": null,
+      "includes_student_services_fee": false
+    },
+    "tuition_trend": [
+      { "year": 2022, "annual_aud": 37000 },
+      { "year": 2023, "annual_aud": 38500 },
+      { "year": 2024, "annual_aud": 40500 },
+      { "year": 2025, "annual_aud": 42768 },
+      { "year": 2026, "annual_aud": 42768 }
+    ],
+    "credit_points_total": null,
+    "delivery_mode": "On-campus",
+    "has_online_option": false,
+    "intakes": ["February", "July"],
+    "cricos_code": null,
+    "program_url": "https://www.uow.edu.au/study/courses/master-of-information-technology/",
+    "career_outcomes": [
+      "Business Analyst",
+      "Information Systems Specialist",
+      "IT Application Analyst",
+      "Security Engineer",
+      "Software Engineer",
+      "Systems Analyst",
+      "Web Developer"
+    ]
+  },
+  {
+    "id": "uts-master-ai",
+    "school_id": "uts",
+    "level": "Postgraduate",
+    "degree_type": "Master",
+    "field": "Artificial Intelligence",
+    "specializations": [
+      "Computer Vision",
+      "Natural Language Processing",
+      "Deep Learning",
+      "Reinforcement Learning",
+      "Data Analytics"
+    ],
+    "duration_years": 2,
+    "tuition": {
+      "annual_aud": 56621,
+      "total_aud": 113242,
+      "currency": "AUD",
+      "per_credit_point_aud": null,
+      "includes_student_services_fee": false
+    },
+    "tuition_trend": [
+      { "year": 2022, "annual_aud": 47000 },
+      { "year": 2023, "annual_aud": 50000 },
+      { "year": 2024, "annual_aud": 53000 },
+      { "year": 2025, "annual_aud": 56621 },
+      { "year": 2026, "annual_aud": 56621 }
+    ],
+    "credit_points_total": null,
+    "delivery_mode": "On-campus",
+    "has_online_option": false,
+    "intakes": ["February", "August"],
+    "cricos_code": "108843D",
+    "program_url": "https://www.uts.edu.au/courses/master-of-artificial-intelligence",
+    "career_outcomes": [
+      "AI Engineer",
+      "Machine Learning Engineer",
+      "Data Scientist",
+      "Research Scientist",
+      "NLP Engineer",
+      "Computer Vision Engineer"
+    ]
+  }
+]

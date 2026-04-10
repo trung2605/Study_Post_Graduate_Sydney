@@ -1,0 +1,254 @@
+[
+  {
+    "id": "wsu",
+    "slug": "wsu",
+    "name": "Western Sydney University",
+    "short_name": "WSU",
+    "logo_url": "https://upload.wikimedia.org/wikipedia/en/thumb/f/fa/Western_Sydney_University_Logo.png/800px-Western_Sydney_University_Logo.png",
+    "hero_image_url": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80",
+    "website_url": "https://www.westernsydney.edu.au",
+    "location": {
+      "suburb": "Parramatta South",
+      "state": "NSW",
+      "postcode": "2150",
+      "distance_to_cbd_km": 24,
+      "coordinates": { "lat": -33.8148, "lng": 151.0017 }
+    },
+    "overview": {
+      "founded_year": 1989,
+      "type": "Public",
+      "total_students": 47000,
+      "international_students_pct": 20,
+      "campus_size_ha": null,
+      "language_of_instruction": "English"
+    },
+    "rankings": {
+      "qs_world_2025": 601,
+      "qs_engineering_2025": null,
+      "times_world_2025": 601,
+      "arwu_world_2025": null,
+      "good_universities_guide_stars": 4
+    },
+    "admission": {
+      "intakes": ["February", "July"],
+      "english_requirements": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "pte_overall": 58,
+        "toefl_ibt": 79
+      },
+      "academic_requirements": {
+        "undergraduate_gpa_min": null,
+        "postgraduate_gpa_min": null,
+        "note": "Bachelor degree or equivalent in any discipline; IT background preferred for direct entry"
+      },
+      "application_fee_aud": 0
+    },
+    "student_support": {
+      "has_vietnamese_community": true,
+      "has_international_office": true,
+      "has_career_center": true,
+      "has_on_campus_housing": true,
+      "counseling_services": true,
+      "airport_pickup": false
+    },
+    "employment": {
+      "graduate_employment_rate_pct": 83,
+      "median_starting_salary_aud": 75000,
+      "top_employers": ["Woolworths", "NSW Government", "Western Sydney Local Health District"],
+      "has_co_op_program": false,
+      "has_internship_program": true
+    },
+    "tags": ["affordable", "acs-accredited", "ai-specialist", "multi-campus"],
+    "last_updated": "2026-04-10"
+  },
+  {
+    "id": "macquarie",
+    "slug": "macquarie",
+    "name": "Macquarie University",
+    "short_name": "MQ",
+    "logo_url": "https://upload.wikimedia.org/wikipedia/en/thumb/8/87/Macquarie_University_logo.svg/1200px-Macquarie_University_logo.svg.png",
+    "hero_image_url": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1200&q=80",
+    "website_url": "https://www.mq.edu.au",
+    "location": {
+      "suburb": "North Ryde",
+      "state": "NSW",
+      "postcode": "2109",
+      "distance_to_cbd_km": 16,
+      "coordinates": { "lat": -33.7738, "lng": 151.1178 }
+    },
+    "overview": {
+      "founded_year": 1964,
+      "type": "Public",
+      "total_students": 44000,
+      "international_students_pct": 38,
+      "campus_size_ha": 135,
+      "language_of_instruction": "English"
+    },
+    "rankings": {
+      "qs_world_2025": 195,
+      "qs_engineering_2025": null,
+      "times_world_2025": 251,
+      "arwu_world_2025": 301,
+      "good_universities_guide_stars": 5
+    },
+    "admission": {
+      "intakes": ["February", "July"],
+      "english_requirements": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "pte_overall": 58,
+        "toefl_ibt": 83
+      },
+      "academic_requirements": {
+        "undergraduate_gpa_min": null,
+        "postgraduate_gpa_min": null,
+        "note": "Bachelor degree or equivalent. IT background beneficial. Other qualifications with relevant work experience considered."
+      },
+      "application_fee_aud": 0
+    },
+    "student_support": {
+      "has_vietnamese_community": true,
+      "has_international_office": true,
+      "has_career_center": true,
+      "has_on_campus_housing": true,
+      "counseling_services": true,
+      "airport_pickup": false
+    },
+    "employment": {
+      "graduate_employment_rate_pct": 85,
+      "median_starting_salary_aud": 80000,
+      "top_employers": ["Optus", "Commonwealth Bank", "PwC", "KPMG", "NSW Government"],
+      "has_co_op_program": false,
+      "has_internship_program": true
+    },
+    "tags": ["qs-ranked", "scholarship-guaranteed", "north-ryde", "acs-accredited", "ai-specialist"],
+    "last_updated": "2026-04-10"
+  },
+  {
+    "id": "uow",
+    "slug": "uow",
+    "name": "University of Wollongong",
+    "short_name": "UOW",
+    "logo_url": "https://upload.wikimedia.org/wikipedia/en/thumb/5/52/University_of_Wollongong_logo.svg/1200px-University_of_Wollongong_logo.svg.png",
+    "hero_image_url": "https://images.unsplash.com/photo-1525926477800-7a3b10316ac6?auto=format&fit=crop&w=1200&q=80",
+    "website_url": "https://www.uow.edu.au",
+    "location": {
+      "suburb": "Wollongong",
+      "state": "NSW",
+      "postcode": "2522",
+      "distance_to_cbd_km": 80,
+      "coordinates": { "lat": -34.4065, "lng": 150.8786 }
+    },
+    "overview": {
+      "founded_year": 1951,
+      "type": "Public",
+      "total_students": 30000,
+      "international_students_pct": 25,
+      "campus_size_ha": null,
+      "language_of_instruction": "English"
+    },
+    "rankings": {
+      "qs_world_2025": 230,
+      "qs_engineering_2025": null,
+      "times_world_2025": 401,
+      "arwu_world_2025": 301,
+      "good_universities_guide_stars": 5
+    },
+    "admission": {
+      "intakes": ["February", "July"],
+      "english_requirements": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "pte_overall": 58,
+        "toefl_ibt": 88
+      },
+      "academic_requirements": {
+        "undergraduate_gpa_min": 60,
+        "postgraduate_gpa_min": null,
+        "note": "A recognised bachelor's degree with average mark of 60% in any area. Substantial practical experience may also be considered."
+      },
+      "application_fee_aud": 0
+    },
+    "student_support": {
+      "has_vietnamese_community": true,
+      "has_international_office": true,
+      "has_career_center": true,
+      "has_on_campus_housing": true,
+      "counseling_services": true,
+      "airport_pickup": false
+    },
+    "employment": {
+      "graduate_employment_rate_pct": 82,
+      "median_starting_salary_aud": 75000,
+      "top_employers": ["BlueScope Steel", "Illawarra Shoalhaven Local Health District", "NSW Government"],
+      "has_co_op_program": false,
+      "has_internship_program": true
+    },
+    "tags": ["regional-post-study-work", "affordable", "acs-accredited", "3yr-regional-visa"],
+    "last_updated": "2026-04-10"
+  },
+  {
+    "id": "uts",
+    "slug": "uts",
+    "name": "University of Technology Sydney",
+    "short_name": "UTS",
+    "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/University_of_Technology_Sydney_logo.svg/1024px-University_of_Technology_Sydney_logo.svg.png",
+    "hero_image_url": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
+    "website_url": "https://www.uts.edu.au",
+    "location": {
+      "suburb": "Ultimo",
+      "state": "NSW",
+      "postcode": "2007",
+      "distance_to_cbd_km": 1,
+      "coordinates": { "lat": -33.8835, "lng": 151.2002 }
+    },
+    "overview": {
+      "founded_year": 1988,
+      "type": "Public",
+      "total_students": 46000,
+      "international_students_pct": 35,
+      "campus_size_ha": null,
+      "language_of_instruction": "English"
+    },
+    "rankings": {
+      "qs_world_2025": 90,
+      "qs_engineering_2025": 101,
+      "times_world_2025": 201,
+      "arwu_world_2025": null,
+      "good_universities_guide_stars": 5
+    },
+    "admission": {
+      "intakes": ["February", "August"],
+      "english_requirements": {
+        "ielts_overall": 6.5,
+        "ielts_min_band": 6.0,
+        "pte_overall": 58,
+        "toefl_ibt": 83
+      },
+      "academic_requirements": {
+        "undergraduate_gpa_min": null,
+        "postgraduate_gpa_min": null,
+        "note": "Bachelor degree in computing science, information technology or computer engineering. Equivalent relevant experience may be considered."
+      },
+      "application_fee_aud": 0
+    },
+    "student_support": {
+      "has_vietnamese_community": true,
+      "has_international_office": true,
+      "has_career_center": true,
+      "has_on_campus_housing": false,
+      "counseling_services": true,
+      "airport_pickup": false
+    },
+    "employment": {
+      "graduate_employment_rate_pct": 89,
+      "median_starting_salary_aud": 90000,
+      "top_employers": ["Atlassian", "Canva", "Optus", "Deloitte", "Commonwealth Bank"],
+      "has_co_op_program": false,
+      "has_internship_program": true
+    },
+    "tags": ["top-100-qs", "city-campus", "tech-central", "ai-specialist", "acs-accredited"],
+    "last_updated": "2026-04-10"
+  }
+]

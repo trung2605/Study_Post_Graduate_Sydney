@@ -1,0 +1,200 @@
+[
+  {
+    "id": "wsu-intl-excellence-10k",
+    "school_id": "wsu",
+    "name": "WSU International Excellence Scholarship ($10,000/year)",
+    "type": "Merit-based",
+    "target_level": ["Postgraduate"],
+    "target_nationality": "International",
+    "value": {
+      "amount_aud": 10000,
+      "coverage_type": "Partial tuition fee offset",
+      "coverage_pct": 24,
+      "is_annual": true,
+      "is_renewable": true,
+      "renewal_condition": "Maintain satisfactory academic progress each year"
+    },
+    "eligibility": {
+      "min_ielts": 6.5,
+      "min_gpa_vietnamese_10": null,
+      "required_documents": ["Transcript", "Valid offer letter"],
+      "extracurricular_required": false
+    },
+    "application": {
+      "deadline": null,
+      "intake_applicable": ["February", "July"],
+      "auto_considered": true,
+      "separate_application_required": false,
+      "application_url": "https://www.westernsydney.edu.au/international/applying/fees-and-costs/scholarships"
+    },
+    "combined_with_other_scholarships": false,
+    "max_recipients_per_year": null,
+    "notes": "Automatically assessed upon application submission. No extra form required. Awarded on academic merit.",
+    "last_updated": "2026-04-10"
+  },
+  {
+    "id": "wsu-50pct-tuition-scholarship",
+    "school_id": "wsu",
+    "name": "WSU 50% Tuition Scholarship (Competitive)",
+    "type": "Competitive merit-based",
+    "target_level": ["Postgraduate"],
+    "target_nationality": "International",
+    "value": {
+      "amount_aud": null,
+      "coverage_type": "50% of total course tuition",
+      "coverage_pct": 50,
+      "is_annual": false,
+      "is_renewable": false,
+      "renewal_condition": null
+    },
+    "eligibility": {
+      "min_ielts": 6.5,
+      "min_gpa_vietnamese_10": null,
+      "required_documents": ["Transcript", "Scholarship application form", "Personal statement"],
+      "extracurricular_required": false
+    },
+    "application": {
+      "deadline": null,
+      "intake_applicable": ["February", "July"],
+      "auto_considered": false,
+      "separate_application_required": true,
+      "application_url": "https://www.westernsydney.edu.au/international/applying/fees-and-costs/scholarships"
+    },
+    "combined_with_other_scholarships": false,
+    "max_recipients_per_year": null,
+    "notes": "Highly competitive. For outstanding academic merit. Cannot be combined with the $10,000/year scholarship.",
+    "last_updated": "2026-04-10"
+  },
+  {
+    "id": "mq-international-10k-auto",
+    "school_id": "macquarie",
+    "name": "MQ International Excellence Scholarship ($10,000/year)",
+    "type": "Merit-based — auto-assessed",
+    "target_level": ["Postgraduate"],
+    "target_nationality": "International — Vietnamese students confirmed eligible",
+    "value": {
+      "amount_aud": 10000,
+      "coverage_type": "Annual tuition credit",
+      "coverage_pct": 22,
+      "is_annual": true,
+      "is_renewable": true,
+      "renewal_condition": "Progress satisfactorily in enrolled program"
+    },
+    "eligibility": {
+      "min_ielts": 6.5,
+      "min_gpa_vietnamese_10": null,
+      "required_documents": ["Transcript", "Offer letter"],
+      "extracurricular_required": false
+    },
+    "application": {
+      "deadline": null,
+      "intake_applicable": ["February", "July"],
+      "auto_considered": true,
+      "separate_application_required": false,
+      "application_url": "https://www.mq.edu.au/study/admissions-and-entry/scholarships/international"
+    },
+    "combined_with_other_scholarships": true,
+    "max_recipients_per_year": null,
+    "notes": "Automatically granted to qualifying Vietnamese international students at time of offer. Confirmed by MQ as guaranteed for Vietnamese applicants who meet admission requirements.",
+    "last_updated": "2026-04-10"
+  },
+  {
+    "id": "mq-vcis-competitive",
+    "school_id": "macquarie",
+    "name": "MQ Vice-Chancellor's International Scholarship (VCIS) — up to $10,000 additional",
+    "type": "Competitive merit-based",
+    "target_level": ["Postgraduate"],
+    "target_nationality": "International — Vietnamese students confirmed eligible",
+    "value": {
+      "amount_aud": 10000,
+      "coverage_type": "Additional one-time or annual tuition credit",
+      "coverage_pct": null,
+      "is_annual": false,
+      "is_renewable": false,
+      "renewal_condition": null
+    },
+    "eligibility": {
+      "min_ielts": 6.5,
+      "min_gpa_vietnamese_10": null,
+      "required_documents": ["Scholarship application form", "Transcript", "Evidence of achievements", "Personal statement"],
+      "extracurricular_required": true
+    },
+    "application": {
+      "deadline": null,
+      "intake_applicable": ["February", "July"],
+      "auto_considered": false,
+      "separate_application_required": true,
+      "application_url": "https://www.mq.edu.au/study/admissions-and-entry/scholarships/international"
+    },
+    "combined_with_other_scholarships": true,
+    "max_recipients_per_year": null,
+    "notes": "Award ranges from $1,000 to $10,000. Can be stacked on top of the automatic $10,000/year scholarship. Students must submit a separate competitive application. Confirmed by MQ to be offered to Vietnamese students alongside the automatic scholarship.",
+    "last_updated": "2026-04-10"
+  },
+  {
+    "id": "uow-30pct-scholarship",
+    "school_id": "uow",
+    "name": "UOW International Postgraduate Scholarship (30% off total fees)",
+    "type": "Merit-based",
+    "target_level": ["Postgraduate"],
+    "target_nationality": "International",
+    "value": {
+      "amount_aud": 25661,
+      "coverage_type": "30% discount on total course tuition",
+      "coverage_pct": 30,
+      "is_annual": false,
+      "is_renewable": false,
+      "renewal_condition": null
+    },
+    "eligibility": {
+      "min_ielts": 6.5,
+      "min_gpa_vietnamese_10": null,
+      "required_documents": ["Transcript", "Offer letter"],
+      "extracurricular_required": false
+    },
+    "application": {
+      "deadline": null,
+      "intake_applicable": ["February", "July"],
+      "auto_considered": true,
+      "separate_application_required": false,
+      "application_url": "https://www.uow.edu.au/study/scholarships/"
+    },
+    "combined_with_other_scholarships": false,
+    "max_recipients_per_year": null,
+    "notes": "30% discount is applied to total course tuition of $85,536 AUD. Scholarship value approximately $25,661 AUD. Auto-considered upon enrolment.",
+    "last_updated": "2026-04-10"
+  },
+  {
+    "id": "uts-30pct-scholarship",
+    "school_id": "uts",
+    "name": "UTS International Postgraduate Excellence Scholarship (30% off total fees)",
+    "type": "Merit-based",
+    "target_level": ["Postgraduate"],
+    "target_nationality": "International",
+    "value": {
+      "amount_aud": 33973,
+      "coverage_type": "30% discount on total course tuition",
+      "coverage_pct": 30,
+      "is_annual": false,
+      "is_renewable": false,
+      "renewal_condition": null
+    },
+    "eligibility": {
+      "min_ielts": 6.5,
+      "min_gpa_vietnamese_10": null,
+      "required_documents": ["Transcript", "Offer letter"],
+      "extracurricular_required": false
+    },
+    "application": {
+      "deadline": null,
+      "intake_applicable": ["February", "August"],
+      "auto_considered": true,
+      "separate_application_required": false,
+      "application_url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships"
+    },
+    "combined_with_other_scholarships": false,
+    "max_recipients_per_year": null,
+    "notes": "30% discount applied to total tuition of $113,242 AUD. Scholarship value approximately $33,973 AUD. Please verify exact terms directly with UTS admissions.",
+    "last_updated": "2026-04-10"
+  }
+]
